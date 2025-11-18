@@ -1,0 +1,111 @@
+Make entire page take full height
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content expands to fill space */
+.main-content {
+  flex: 1;
+  margin-top: 100px; /* space for fixed header */
+  padding: 60px 40px 80px; /* bottom padding to avoid footer overlap */
+  color: #fff;
+  background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Footer stays at bottom naturally */
+footer {
+  margin-top: auto;
+}
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fixed header centered horizontally and vertically */
+header, .app-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 120px; /* consistent header height */
+  background-color: #0b1120; /* dark header */
+  z-index: 1000;
+  display: flex;
+  align-items: center; /* vertical centering */
+  justify-content: center; /* horizontal centering */
+}
+
+.header-inner {
+  max-width: 960px;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.app-title {
+  margin: 0;
+  color: white;
+  font-size: 1.5rem;
+}
+
+main {
+  flex: 1;
+  margin-top: 120px; /* push content below fixed header */
+  padding: 40px;
+  color: white;
+}
+
+footer {
+  background-color: #0b1120;
+  text-align: center;
+  color: white;
+  padding: 15px;
+}
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make the entire page stretch full height */
+body, html, #root {
+  height: 100%;
+}
+
+/* Layout fix */
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Keep header fixed */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Push content below header */
+.main-content {
+  flex: 1;
+  margin-top: 120px; /* adjust this depending on your header height */
+  padding: 40px;
+  color: white;
+  background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+}
+
+/* Footer styling */
+footer {
+  background-color: #0b1120;
+  text-align: center;
+  color: white;
+  padding: 20px;
+  margin-top: auto; /* ensures footer stays at bottom */
+}
